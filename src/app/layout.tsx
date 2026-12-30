@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SmoothScroll from "@/components/SmoothScroll";
 import Providers from "@/components/Providers";
 
-export const metadata: Metadata = { title: "Nexora", description: "Automation, AI voice agents and software development." };
+export const metadata: Metadata = { title: "Nexora", description: "Websites, apps, software, design, automation and AI agents." };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

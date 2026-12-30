@@ -5,24 +5,26 @@ import Reveal from "@/components/Reveal";
 const next = [["You send the form", "Choose a service and describe your need."], ["We read it", "We may ask a few questions by email."], ["We discuss the plan", "Scope, timeline and cost are agreed before work starts."]];
 const founders = [["Priyanshu", "Founder"], ["Divyanshu", "Co-founder"]];
 
-export default function Contact() {
+export default async function Contact({ searchParams }: { searchParams: Promise<{ service?: string }> }) {
+  const { service } = await searchParams;
   return (
     <>
-      <section className="bg-night px-5 py-20 text-bone">
+      <section className="px-5 py-20">
         <div className="mx-auto grid max-w-6xl items-start gap-14 md:grid-cols-[1fr_1.1fr]">
           <Reveal>
             <h1 className="text-5xl font-medium tracking-tight md:text-7xl">Let’s talk about your project.</h1>
-            <ol className="mt-14 space-y-7 border-l border-white/20 pl-7">
+            <p className="mt-6 max-w-md text-lg text-muted">Share your idea or problem. It helps to mention your goal, who will use the product, what you already have and any date you are working towards.</p>
+            <ol className="mt-14 space-y-7 border-l border-line pl-7">
               {next.map(([t, d]) => (
                 <li key={t} className="relative">
-                  <span className="absolute -left-8 top-2 size-2 rounded-full bg-mint" />
+                  <span className="absolute -left-8 top-2 size-2 rounded-full bg-teal" />
                   <h2 className="text-xl font-medium">{t}</h2>
-                  <p className="text-bone/65">{d}</p>
+                  <p className="text-muted">{d}</p>
                 </li>
               ))}
             </ol>
           </Reveal>
-          <Reveal delay={0.15} className="text-ink"><ContactForm /></Reveal>
+          <Reveal delay={0.15} className="text-ink"><ContactForm key={service} slug={service} /></Reveal>
         </div>
       </section>
       <section className="mx-auto max-w-6xl px-5 pt-24">

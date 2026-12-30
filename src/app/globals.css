@@ -1,18 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  --color-night: #0c2627;
-  --color-bone: #f3f4ef;
-  --color-ink: #122322;
-  --color-muted: #566664;
-  --color-teal: #0f6b5c;
-  --color-mint: #93d5c0;
-  --color-line: #d5dad3;
+  --color-night: #1b1a1f;
+  --color-bone: #faf8f4;
+  --color-ink: #1b1a1f;
+  --color-muted: #625e58;
+  --color-teal: #b23c17;
+  --color-mint: #ffb59c;
+  --color-line: #e4ded3;
   --font-sans: "Instrument Sans Variable", system-ui, sans-serif;
 }
 
 body { background: var(--color-bone); color: var(--color-ink); }
 :focus-visible { outline: 2px solid var(--color-teal); outline-offset: 3px; }
-.flow { stroke-dasharray: 4 196; animation: flow 6s linear infinite; }
-@keyframes flow { to { stroke-dashoffset: -200; } }
-@media (prefers-reduced-motion: reduce) { .flow { animation: none; } }

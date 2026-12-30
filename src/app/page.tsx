@@ -1,46 +1,70 @@
 import Link from "next/link";
-import Pipeline from "@/components/Pipeline";
-import Process from "@/components/Process";
-import Reveal from "@/components/Reveal";
-import ServiceList from "@/components/ServiceList";
 import Faq from "@/components/Faq";
+import Reveal from "@/components/Reveal";
+import ServiceGrid from "@/components/ServiceGrid";
 import { services } from "@/lib/data";
+
+const values = [
+  ["Understanding first", "We begin with your goal and the people who will use the product, before choosing any technology."],
+  ["Visible progress", "Work is developed in stages, so you can see it taking shape and share feedback early."],
+  ["Plain communication", "We explain options in simple words, so you can decide without needing a technical background."],
+  ["Room to grow", "We plan the structure so that new features can be added when your needs change."],
+];
+
+const steps = [["Understand", "We discuss your goal, your users and your current way of working, then note the requirement."], ["Design", "We prepare the user flow and screens. You review them and suggest changes."], ["Build", "Development happens in stages, with your feedback taken along the way."], ["Launch", "We test the product, deploy it and walk you through how to use it."]];
 
 export default function Home() {
   return (
     <>
-      <section className="bg-night px-5 py-20 text-bone md:py-28">
-        <div className="mx-auto grid max-w-6xl items-center gap-14 md:grid-cols-[1.15fr_1fr]">
-          <Reveal>
-            <h1 className="text-5xl font-medium leading-[1.05] tracking-tight md:text-7xl">Systems that keep your business moving.</h1>
-            <p className="mt-7 max-w-md text-lg text-bone/70">Nexora builds automation, AI voice agents, web and mobile applications, and custom software.</p>
-            <div className="mt-10 flex flex-wrap items-center gap-6">
-              <Link href="/contact" className="rounded-full bg-mint px-7 py-3 font-semibold text-night transition duration-300 hover:bg-white">Discuss a project</Link>
-              <Link href="/services" className="underline decoration-white/30 underline-offset-8 transition hover:decoration-mint">View services</Link>
-            </div>
+      <section className="px-5 pb-20 pt-24 text-center md:pt-32">
+        <Reveal className="mx-auto max-w-4xl">
+          <h1 className="text-5xl font-medium leading-[1.05] tracking-tight md:text-7xl">Technology built <span className="text-teal">around your business.</span></h1>
+          <p className="mx-auto mt-7 max-w-xl text-lg text-muted">Nexora is a technology service provider. We design and develop websites, apps and software, and set up automation and AI agents, based on what your work actually needs.</p>
+          <div className="mt-10 flex flex-wrap justify-center gap-4">
+            <Link href="/contact" className="rounded-full bg-night px-7 py-3 font-semibold text-bone transition duration-300 hover:bg-teal">Start a project</Link>
+            <Link href="/services" className="rounded-full border border-line bg-white px-7 py-3 font-semibold transition duration-300 hover:border-ink">See all services</Link>
+          </div>
+        </Reveal>
+      </section>
+      <section className="mx-auto max-w-6xl px-5 pb-24">
+        <h2 className="text-4xl font-medium tracking-tight">What we offer</h2>
+        <p className="mb-10 mt-4 max-w-2xl text-lg text-muted">Take a single service or combine several in one project, so the parts are planned to work together.</p>
+        <ServiceGrid />
+      </section>
+      <section className="border-y border-line bg-white px-5 py-24">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="mb-12 max-w-2xl text-4xl font-medium tracking-tight">What you can expect while working with us</h2>
+          <div className="grid gap-x-14 gap-y-10 md:grid-cols-2">
+            {values.map(([h, d]) => (
+              <Reveal key={h} className="border-l-2 border-teal pl-6">
+                <h3 className="text-2xl font-medium">{h}</h3>
+                <p className="mt-3 leading-relaxed text-muted">{d}</p>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="mx-auto max-w-6xl px-5 py-24">
+        <h2 className="mb-8 text-4xl font-medium tracking-tight">Where we can help</h2>
+        {services.map((s) => (
+          <Reveal key={s.slug}>
+            <Link href={`/contact?service=${s.slug}`} className="grid gap-2 border-b border-line py-6 transition-colors duration-300 hover:text-teal md:grid-cols-[1.6fr_1fr]">
+              <span className="text-xl">{s.when}</span><span className="font-semibold md:text-right">{s.name} →</span>
+            </Link>
           </Reveal>
-          <Pipeline />
-        </div>
+        ))}
       </section>
-      <section className="mx-auto max-w-6xl px-5 pt-28">
-        <Reveal><h2 className="mb-12 max-w-xl text-4xl font-medium tracking-tight">Does any of this sound familiar?</h2></Reveal>
-        <div className="grid border-t border-line md:grid-cols-3">
-          {services.slice(0, 3).map((x, i) => (
-            <Reveal key={x.name} delay={i * 0.12} className="border-b border-line py-8 md:pr-8">
-              <p className="text-2xl leading-snug">{x.when}</p>
-              <p className="mt-6 font-semibold text-teal">{x.name}</p>
-            </Reveal>
-          ))}
-        </div>
-      </section>
-      <section className="mx-auto max-w-6xl px-5 py-28">
-        <Reveal><h2 className="mb-12 text-4xl font-medium tracking-tight">What we do</h2></Reveal>
-        <ServiceList />
-      </section>
-      <section className="border-t border-line bg-white px-5 py-28">
-        <div className="mx-auto grid max-w-6xl gap-14 md:grid-cols-2">
-          <h2 className="h-fit text-4xl font-medium tracking-tight md:sticky md:top-28">How a project runs</h2>
-          <Process />
+      <section className="bg-night px-5 py-24 text-bone">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="mb-12 text-4xl font-medium tracking-tight">How we work</h2>
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {steps.map(([t, d], i) => (
+              <Reveal key={t} delay={i * 0.12} className="border-t border-white/20 pt-6">
+                <h3 className="text-2xl text-mint">{t}</h3>
+                <p className="mt-3 text-bone/70">{d}</p>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
       <Faq />
