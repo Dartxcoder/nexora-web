@@ -8,7 +8,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-bone/90 text-ink backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
-        <Link href="/" className="text-lg font-semibold tracking-tight">Nexora</Link>
+        <Link href="/" className="text-[30px] font-bold tracking-tight">Bayiki</Link>
         <nav className="flex gap-5 text-sm sm:gap-9">
           {[["/", "Home"], ["/services", "Services"], ["/contact", "Contact"]].map(([href, label]) => (
             <Link key={href} href={href} className={`relative py-2 transition-colors hover:text-ink ${path === href ? "text-ink" : "text-muted"}`}>

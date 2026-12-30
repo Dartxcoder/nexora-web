@@ -4,7 +4,7 @@ import { services } from "@/lib/data";
 
 export default function ServiceGrid({ detailed = false }: { detailed?: boolean }) {
   return (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       {services.map((s, i) => (
         <Reveal key={s.name} delay={(i % 3) * 0.1} className="h-full">
           <Link href={detailed ? `/contact?service=${s.slug}` : `/services#${s.slug}`} className="group flex h-full flex-col rounded-2xl border border-line bg-white p-7 transition duration-500 hover:-translate-y-1 hover:border-teal hover:shadow-xl hover:shadow-night/5">

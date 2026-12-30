@@ -5,9 +5,9 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-col justify-between gap-8 border-b border-white/15 pb-14 md:flex-row md:items-end">
           <p className="max-w-lg text-3xl font-medium leading-snug tracking-tight">Whatever you need built in code, tell us about it.</p>
-          <Link href="/contact" className="w-fit rounded-full bg-mint px-7 py-3 font-semibold text-night transition duration-300 hover:bg-white">Start a conversation</Link>
+          <Link href="/contact" className="w-fit rounded-full bg-mint px-7 py-3 font-semibold text-night">Start a conversation</Link>
         </div>
-        <p className="pt-6 text-sm text-bone/60">© {new Date().getFullYear()} Nexora</p>
+        <p className="pt-6 text-sm text-bone/60">© {new Date().getFullYear()} Bayiki</p>
       </div>
     </footer>
   );

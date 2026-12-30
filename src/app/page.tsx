@@ -19,7 +19,7 @@ export default function Home() {
       <section className="px-5 pb-20 pt-24 text-center md:pt-32">
         <Reveal className="mx-auto max-w-4xl">
           <h1 className="text-5xl font-medium leading-[1.05] tracking-tight md:text-7xl">Technology built <span className="text-teal">around your business.</span></h1>
-          <p className="mx-auto mt-7 max-w-xl text-lg text-muted">Nexora is a technology service provider. We design and develop websites, apps and software, and set up automation and AI agents, based on what your work actually needs.</p>
+          <p className="mx-auto mt-7 max-w-xl text-lg text-muted">Bayiki is a technology service provider. We design and develop websites, apps and software, and set up automation and AI agents, based on what your work actually needs.</p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <Link href="/contact" className="rounded-full bg-night px-7 py-3 font-semibold text-bone transition duration-300 hover:bg-teal">Start a project</Link>
             <Link href="/services" className="rounded-full border border-line bg-white px-7 py-3 font-semibold transition duration-300 hover:border-ink">See all services</Link>

@@ -3,7 +3,7 @@ import Faq from "@/components/Faq";
 import Reveal from "@/components/Reveal";
 
 const next = [["You send the form", "Choose a service and describe your need."], ["We read it", "We may ask a few questions by email."], ["We discuss the plan", "Scope, timeline and cost are agreed before work starts."]];
-const founders = [["Priyanshu", "Founder"], ["Divyanshu", "Co-founder"]];
+const founders = [["Priyanshu Chaurasiya", "Founder"], ["Divyanshu Ojha", "Co-founder"]];
 
 export default async function Contact({ searchParams }: { searchParams: Promise<{ service?: string }> }) {
   const { service } = await searchParams;
