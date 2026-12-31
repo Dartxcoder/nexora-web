@@ -35,7 +35,7 @@ export default function ContactForm({ slug }: { slug?: string }) {
         <legend className="mb-3 text-sm text-muted">What do you need help with?</legend>
         <div className="flex flex-wrap gap-2">
           {[...services, { name: "Something else" }].map((x) => (
-            <button type="button" key={x.name} aria-pressed={topic === x.name} onClick={() => { setTopic(x.name); setNeed(""); }} className={`relative cursor-pointer rounded-full border border-line px-4 py-2 text-sm transition-colors duration-500 ${topic === x.name ? "text-white" : "hover:border-teal"}`}>
+            <button type="button" key={x.name} aria-pressed={topic === x.name} onClick={() => { setTopic(x.name); setNeed(""); }} className={`relative cursor-pointer rounded-full border border-line px-4 py-2 text-sm transition-colors duration-500 ${topic === x.name ? "text-bone" : "hover:border-teal"}`}>
               {topic === x.name && <motion.span layoutId="topic" className="absolute inset-0 rounded-full bg-teal" />}
               <span className="relative">{x.name}</span>
             </button>

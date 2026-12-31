@@ -1,13 +1,14 @@
 @import "tailwindcss";
 
 @theme {
-  --color-night: #1b1a1f;
-  --color-bone: beige;
-  --color-ink: #1b1a1f;
-  --color-muted: #625e58;
-  --color-teal: #b23c17;
-  --color-mint: #ffb59c;
-  --color-line: #e4ded3;
+  --color-white: #e4d5b7;
+  --color-night: #2b2218;
+  --color-bone: #eee4ce;
+  --color-ink: #2b2218;
+  --color-muted: #51463a;
+  --color-teal: #86310b;
+  --color-mint: #f2c79b;
+  --color-line: #cdb994;
   --font-sans: "Instrument Sans Variable", system-ui, sans-serif;
 }
 

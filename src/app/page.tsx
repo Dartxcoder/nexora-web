@@ -33,7 +33,7 @@ export default function Home() {
       </section>
       <section className="border-y border-line bg-white px-5 py-24">
         <div className="mx-auto max-w-6xl">
-          <h2 className="mb-12 max-w-2xl text-4xl font-medium tracking-tight">What you can expect while working with us</h2>
+          <h2 className="mb-12 max-w-2xl text-balance text-4xl font-medium tracking-tight">What you can expect while working with us</h2>
           <div className="grid gap-x-14 gap-y-10 md:grid-cols-2">
             {values.map(([h, d]) => (
               <Reveal key={h} className="border-l-2 border-teal pl-6">
@@ -59,7 +59,7 @@ export default function Home() {
           <h2 className="mb-12 text-4xl font-medium tracking-tight">How we work</h2>
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map(([t, d], i) => (
-              <Reveal key={t} delay={i * 0.12} className="border-t border-white/20 pt-6">
+              <Reveal key={t} delay={i * 0.12} className="border-t border-bone/20 pt-6">
                 <h3 className="text-2xl text-mint">{t}</h3>
                 <p className="mt-3 text-bone/70">{d}</p>
               </Reveal>
