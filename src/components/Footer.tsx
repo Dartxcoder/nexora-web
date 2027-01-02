@@ -7,7 +7,10 @@ export default function Footer() {
           <p className="max-w-lg text-3xl font-medium leading-snug tracking-tight">Whatever you need built in code, tell us about it.</p>
           <Link href="/contact" className="w-fit rounded-full bg-mint px-7 py-3 font-semibold text-night">Start a conversation</Link>
         </div>
-        <p className="pt-6 text-sm text-bone/60">© {new Date().getFullYear()} Bayiki</p>
+        <div className="flex flex-wrap justify-between gap-4 pt-6 text-sm text-bone/70">
+          <p>© {new Date().getFullYear()} Bayiki</p>
+          <nav className="flex gap-5"><Link href="/terms" className="hover:text-bone">Terms and Conditions</Link><Link href="/disclaimer" className="hover:text-bone">Disclaimer</Link></nav>
+        </div>
       </div>
     </footer>
   );
