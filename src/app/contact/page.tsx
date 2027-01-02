@@ -2,6 +2,8 @@ import ContactForm from "@/components/ContactForm";
 import Faq from "@/components/Faq";
 import Reveal from "@/components/Reveal";
 
+const email = "bayiki9787@gmail.com"; // put your mail ID here
+
 const next = [["You send the form", "Choose a service and describe your need."], ["We read it", "We may ask a few questions by email."], ["We discuss the plan", "Scope, timeline and cost are agreed before work starts."]];
 const founders = [["Priyanshu Chaurasiya", "Founder"], ["Divyanshu Ojha", "Co-founder"]];
 
@@ -14,6 +16,9 @@ export default async function Contact({ searchParams }: { searchParams: Promise<
           <Reveal>
             <h1 className="text-5xl font-medium tracking-tight md:text-7xl">Let’s talk about your project.</h1>
             <p className="mt-6 max-w-md text-lg text-muted">Share your idea or problem. It helps to mention your goal, who will use the product, what you already have and any date you are working towards.</p>
+            <p className="mt-4 text-muted">
+              Email: <a href={`mailto:${email}`} className="break-all underline underline-offset-4 hover:text-teal">{email}</a>
+            </p>
             <ol className="mt-14 space-y-7 border-l border-line pl-7">
               {next.map(([t, d]) => (
                 <li key={t} className="relative">
@@ -28,7 +33,7 @@ export default async function Contact({ searchParams }: { searchParams: Promise<
         </div>
       </section>
       <section className="mx-auto max-w-6xl px-5 pt-24">
-        <h2 className="mb-10 text-4xl font-medium tracking-tight">The people behind Nexora</h2>
+        <h2 className="mb-10 text-4xl font-medium tracking-tight">The people behind Bayiki</h2>
         <div className="grid gap-5 md:grid-cols-2">
           {founders.map(([name, role], i) => (
             <Reveal key={name} delay={i * 0.12}>

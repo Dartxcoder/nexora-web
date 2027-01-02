@@ -9,7 +9,7 @@ export const services = [
 ];
 
 export const faqs = [
-  ["Which kind of work can I bring to Nexora?", "Websites, apps, custom software, design, automation and AI agents. If your need is different but related to code, send it to us and ask."],
+  ["Which kind of work can I bring to Bayiki?", "Websites, apps, custom software, design, automation and AI agents. If your need is different but related to code, send it to us and ask."],
   ["What should I write in my first message?", "What you want to achieve, who will use it, and any tool or website you already have. A few lines are enough to begin."],
   ["Can one project include more than one service?", "Yes. For example, a web application may also need design and automation. Mention everything in your message."],
   ["Can you work on something I already have?", "Share what exists and what is not working. We will look at it before suggesting changes or a rebuild."],

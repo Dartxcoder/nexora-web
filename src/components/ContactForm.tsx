@@ -20,7 +20,7 @@ export default function ContactForm({ slug }: { slug?: string }) {
       const res = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), access_key: key, service: topic, requirement: need, subject: `New Nexora enquiry: ${topic}` }),
+        body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), access_key: key, service: topic, requirement: need, subject: `New Bayiki enquiry: ${topic}` }),
       });
       if (!(await res.json()).success) throw new Error();
       form.reset();
